@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "简历信息一键填充",
+  "version": "1.0.0",
+  "description": "在招聘网站自动识别简历基础信息表单并一键填充，支持智联、BOSS直聘、前程无忧等主流站点",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "简历信息一键填充"
+  },
+  "permissions": ["storage", "activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["autoWrite.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

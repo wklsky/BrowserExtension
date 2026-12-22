@@ -1,0 +1,67 @@
+<!--
+ * @Author: wj
+ * @FilePath: 自动填写简历信息/popup.html
+ * @Description: 插件弹窗页：录入并持久化个人简历基础信息，提供“填充当前页面”入口
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>简历信息一键填充</title>
+  <style>
+    body { width: 340px; margin: 0; padding: 16px; font-family: "Microsoft YaHei", sans-serif; font-size: 13px; }
+    h3 { margin: 0 0 12px; font-size: 15px; color: #1f6feb; }
+    .field { display: flex; align-items: center; margin-bottom: 8px; }
+    .field label { width: 72px; flex-shrink: 0; color: #555; }
+    .field input, .field select, .field textarea {
+      flex: 1; padding: 5px 8px; border: 1px solid #d0d7de; border-radius: 4px; font-size: 13px; box-sizing: border-box;
+    }
+    .btns { display: flex; gap: 8px; margin-top: 12px; }
+    .btns button {
+      flex: 1; padding: 8px 0; border: none; border-radius: 4px; cursor: pointer; font-size: 13px;
+    }
+    #saveBtn { background: #1f6feb; color: #fff; }
+    #fillBtn { background: #2da44e; color: #fff; }
+    #tip { margin-top: 10px; text-align: center; color: #2da44e; min-height: 18px; }
+  </style>
+</head>
+<body>
+  <h3>简历基础信息</h3>
+  <div class="field"><label>姓名</label><input id="name" placeholder="张三"></div>
+  <div class="field"><label>性别</label>
+    <select id="gender">
+      <option value="">请选择</option>
+      <option value="男">男</option>
+      <option value="女">女</option>
+    </select>
+  </div>
+  <div class="field"><label>出生年月</label><input id="birthday" placeholder="1995-06"></div>
+  <div class="field"><label>手机号</label><input id="phone" placeholder="13800000000"></div>
+  <div class="field"><label>邮箱</label><input id="email" placeholder="example@mail.com"></div>
+  <div class="field"><label>学历</label>
+    <select id="education">
+      <option value="">请选择</option>
+      <option>大专</option>
+      <option>本科</option>
+      <option>硕士</option>
+      <option>博士</option>
+    </select>
+  </div>
+  <div class="field"><label>毕业院校</label><input id="school" placeholder="某某大学"></div>
+  <div class="field"><label>专业</label><input id="major" placeholder="计算机科学与技术"></div>
+  <div class="field"><label>毕业时间</label><input id="graduation" placeholder="2018-06"></div>
+  <div class="field"><label>工作年限</label><input id="workYears" placeholder="5"></div>
+  <div class="field"><label>现居城市</label><input id="city" placeholder="杭州"></div>
+  <div class="field"><label>期望职位</label><input id="expectJob" placeholder="前端开发工程师"></div>
+  <div class="field"><label>期望薪资</label><input id="expectSalary" placeholder="15k-20k"></div>
+  <div class="field"><label>个人优势</label><textarea id="advantage" rows="2" placeholder="一句话自我评价"></textarea></div>
+
+  <div class="btns">
+    <button id="saveBtn">保存信息</button>
+    <button id="fillBtn">填充当前页面</button>
+  </div>
+  <div id="tip"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
